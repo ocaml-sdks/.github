@@ -30,6 +30,9 @@ in Node.js or in a Cloudflare Worker.
   an API that has no SDK here.
 - [graphql-gen](https://github.com/ocaml-sdks/graphql-gen) gives typed
   GraphQL queries, from an API's schema.
+- [httpc](https://github.com/ocaml-sdks/httpc) is an HTTP client for
+  the runners, with HTTP/1.1, HTTP/2 and a pool of connections. It has
+  just started.
 - [protojson-jsont](https://github.com/ocaml-sdks/protojson-jsont) has
   [jsont](https://erratique.ch/software/jsont) codecs for the JSON form
   of protocol buffers.
