@@ -1,5 +1,3 @@
-# OCaml SDKs
-
 These are OCaml libraries for web APIs. Each SDK is generated from the
 API's own description, such as an OpenAPI specification, a GraphQL
 schema or Google's Discovery documents. It covers the whole API, with
