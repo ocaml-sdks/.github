@@ -1,0 +1,47 @@
+# OCaml SDKs
+
+These are OCaml libraries for web APIs. Each SDK is generated from the
+API's own description, such as an OpenAPI specification, a GraphQL
+schema or Google's Discovery documents. It covers the whole API, with
+its documentation, and can be regenerated when the description changes.
+
+The generated code does no I/O itself. A function returns the request
+it stands for, and a **runner** sends it, with Lwt, Eio or Async. The
+runner retries failed requests and paces them as each API asks. With
+Lwt, the same code also runs in JavaScript and WebAssembly, in a browser,
+in Node.js or in a Cloudflare Worker.
+
+## SDKs
+
+| Service | Repository | What it covers |
+|---|---|---|
+| Anthropic | [anthropic](https://github.com/ocaml-sdks/anthropic) | The Claude API, with streamed messages |
+| Cloudflare | [cloudflare](https://github.com/ocaml-sdks/cloudflare) | The REST API, and Cloudflare Workers written in OCaml |
+| GitHub | [github](https://github.com/ocaml-sdks/github) | The REST API, typed GraphQL queries, webhooks and GitHub Apps |
+| Google Cloud | [gcloud](https://github.com/ocaml-sdks/gcloud) | Google's REST APIs, gRPC, and layers for Cloud Storage, Pub/Sub, BigQuery and others |
+| Hetzner | [hetzner](https://github.com/ocaml-sdks/hetzner) | The Cloud API and the Hetzner API |
+| OpenAI | [openai](https://github.com/ocaml-sdks/openai) | The OpenAI API, with streamed answers and the WebSocket APIs |
+| Shopify | [shopify](https://github.com/ocaml-sdks/shopify) | Typed GraphQL queries for the Admin and Storefront APIs, bulk queries and webhooks |
+| Stripe | [stripe](https://github.com/ocaml-sdks/stripe) | The API, v1 and v2, and typed webhooks |
+
+## Generators and libraries
+
+- [openapi-gen](https://github.com/ocaml-sdks/openapi-gen) generates
+  bindings from an OpenAPI specification, and holds the runtime and the
+  runners that all the SDKs share. It works with any specification, for
+  an API that has no SDK here.
+- [graphql-gen](https://github.com/ocaml-sdks/graphql-gen) gives typed
+  GraphQL queries, from an API's schema.
+- [protojson-jsont](https://github.com/ocaml-sdks/protojson-jsont) has
+  [jsont](https://erratique.ch/software/jsont) codecs for the JSON form
+  of protocol buffers.
+
+[examples](https://github.com/ocaml-sdks/examples) shows several SDKs
+used together. So far, it holds a GitHub App that runs as a Cloudflare
+Worker.
+
+## Status
+
+None of these is in opam yet. openapi-gen, which the others build on,
+comes first. Until then, they install from GitHub with `opam pin`, and
+the READMEs of the SDKs and of the generators give the commands.
