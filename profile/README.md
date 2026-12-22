@@ -30,10 +30,11 @@ in Node.js or in a Cloudflare Worker.
   an API that has no SDK here.
 - [graphql-gen](https://github.com/ocaml-sdks/graphql-gen) gives typed
   GraphQL queries, from an API's schema.
-- [httpc](https://github.com/ocaml-sdks/httpc) holds an HTTP client,
-  httpc, and a server, httpd, both with HTTP/1.1 and HTTP/2, and the
-  packages around them: sessions, a router, WebSockets. A branch of
-  openapi-gen sends the SDKs' requests through httpc.
+- [navette](https://github.com/ocaml-sdks/navette) is HTTP for OCaml:
+  a client, httpc, and a server, httpd, both with HTTP/1.1 and HTTP/2
+  and with Lwt, Eio or Async, and the packages around them: sessions, a
+  router, WebSockets. A branch of openapi-gen sends the SDKs' requests
+  through httpc.
 - [protojson-jsont](https://github.com/ocaml-sdks/protojson-jsont) has
   [jsont](https://erratique.ch/software/jsont) codecs for the JSON form
   of protocol buffers.
