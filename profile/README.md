@@ -15,6 +15,7 @@ in Node.js or in a Cloudflare Worker.
 |---|---|---|
 | Anthropic | [anthropic](https://github.com/ocaml-sdks/anthropic) | The Claude API, with streamed messages |
 | Cloudflare | [cloudflare](https://github.com/ocaml-sdks/cloudflare) | The REST API, and Cloudflare Workers written in OCaml |
+| DigitalOcean | [digitalocean](https://github.com/ocaml-sdks/digitalocean) | The API: Droplets, Kubernetes, databases, apps, the GenAI platform and the rest, and its actions |
 | GitHub | [github](https://github.com/ocaml-sdks/github) | The REST API, typed GraphQL queries, webhooks and GitHub Apps |
 | Google Cloud | [gcloud](https://github.com/ocaml-sdks/gcloud) | Google's REST APIs, gRPC, and layers for Cloud Storage, Pub/Sub, BigQuery and others |
 | Hetzner | [hetzner](https://github.com/ocaml-sdks/hetzner) | The Cloud API and the Hetzner API |
@@ -33,8 +34,8 @@ in Node.js or in a Cloudflare Worker.
 - [navette](https://github.com/ocaml-sdks/navette) is HTTP for OCaml:
   a client, httpc, and a server, httpd, both with HTTP/1.1 and HTTP/2
   and with Lwt, Eio or Async, and the packages around them: sessions, a
-  router, WebSockets. A branch of openapi-gen sends the SDKs' requests
-  through httpc.
+  router, WebSockets. openapi-gen's native runners send the SDKs'
+  requests through httpc.
 - [protojson-jsont](https://github.com/ocaml-sdks/protojson-jsont) has
   [jsont](https://erratique.ch/software/jsont) codecs for the JSON form
   of protocol buffers.
