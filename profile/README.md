@@ -16,7 +16,7 @@ in Node.js or in a Cloudflare Worker.
 | Anthropic | [anthropic](https://github.com/ocaml-sdks/anthropic) | The Claude API, with streamed messages |
 | Cloudflare | [cloudflare](https://github.com/ocaml-sdks/cloudflare) | The REST API, and Cloudflare Workers written in OCaml |
 | DigitalOcean | [digitalocean](https://github.com/ocaml-sdks/digitalocean) | The API: Droplets, Kubernetes, databases, apps, the GenAI platform and the rest, and its actions |
-| Discord | [discord](https://github.com/ocaml-sdks/discord) | The HTTP API for bots and applications: messages and files, guilds, slash commands, interactions and webhooks |
+| Discord | [discord](https://github.com/ocaml-sdks/discord) | The HTTP API for bots and applications, the Gateway's events over WebSocket, and interactions with their signatures checked |
 | GitHub | [github](https://github.com/ocaml-sdks/github) | The REST API, typed GraphQL queries, webhooks and GitHub Apps |
 | Google Cloud | [gcloud](https://github.com/ocaml-sdks/gcloud) | Google's REST APIs, gRPC, and layers for Cloud Storage, Pub/Sub, BigQuery and others |
 | Hetzner | [hetzner](https://github.com/ocaml-sdks/hetzner) | The Cloud API and the Hetzner API |
