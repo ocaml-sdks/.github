@@ -20,6 +20,7 @@ in Node.js or in a Cloudflare Worker.
 | GitHub | [github](https://github.com/ocaml-sdks/github) | The REST API, typed GraphQL queries, webhooks and GitHub Apps |
 | Google Cloud | [gcloud](https://github.com/ocaml-sdks/gcloud) | Google's REST APIs, gRPC, and layers for Cloud Storage, Pub/Sub, BigQuery and others |
 | Hetzner | [hetzner](https://github.com/ocaml-sdks/hetzner) | The Cloud API and the Hetzner API |
+| Kubernetes | [kubernetes](https://github.com/ocaml-sdks/kubernetes) | The stable API groups, clusters from kubeconfig files or a pod's service account, and watches |
 | Linear | [linear](https://github.com/ocaml-sdks/linear) | Typed GraphQL queries for issues, projects and the rest, file uploads, OAuth apps and webhooks |
 | OpenAI | [openai](https://github.com/ocaml-sdks/openai) | The OpenAI API, with streamed answers and the WebSocket APIs |
 | Resend | [resend](https://github.com/ocaml-sdks/resend) | The email API: sending, domains, contacts, broadcasts and inboxes, and typed webhooks |
