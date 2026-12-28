@@ -22,6 +22,7 @@ in Node.js or in a Cloudflare Worker.
 | Hetzner | [hetzner](https://github.com/ocaml-sdks/hetzner) | The Cloud API and the Hetzner API |
 | Linear | [linear](https://github.com/ocaml-sdks/linear) | Typed GraphQL queries for issues, projects and the rest, file uploads, OAuth apps and webhooks |
 | OpenAI | [openai](https://github.com/ocaml-sdks/openai) | The OpenAI API, with streamed answers and the WebSocket APIs |
+| Resend | [resend](https://github.com/ocaml-sdks/resend) | The email API: sending, domains, contacts, broadcasts and inboxes, and typed webhooks |
 | Shopify | [shopify](https://github.com/ocaml-sdks/shopify) | Typed GraphQL queries for the Admin and Storefront APIs, bulk queries and webhooks |
 | Stripe | [stripe](https://github.com/ocaml-sdks/stripe) | The API, v1 and v2, and typed webhooks |
 
